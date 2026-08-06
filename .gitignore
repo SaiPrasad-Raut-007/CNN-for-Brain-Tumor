@@ -1,0 +1,7 @@
+Processed_Training/
+Processed_Test/
+Testing/
+Training/
+model.h5
+pyrightconfig.json
+.venv/
